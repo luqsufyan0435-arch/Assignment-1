@@ -95,13 +95,8 @@ while True:
         print("Too low")
     else:
         print(" Too high")
+        
 
-    
-
-
-
- 
-# check prime number
 
 
 
